@@ -1,0 +1,10 @@
+#Miembros del equipo:
+- Hugo Valls Sabater
+- Daniel Salanova Dmitriyev
+
+Mejoras implementadas:
+
+*buffer entradas buscar_entradas y mi_dir
+*mi_ls mejoras menos lo de "mi_ls -l"
+*caché directorios última escritura y lectura
+*mi_touch y mi_rm_dir
